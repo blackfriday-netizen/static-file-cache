@@ -1,6 +1,6 @@
-version=20261229.1
-sha256=6d567af809ce3c182a7041eb4d49d31953080dc58a5156d84c7714985f9df2f6
-size=117517
-url=https://0a218fee.lazyrabbit.pages.dev/deploy.served.sh
-url2=https://raw.githubusercontent.com/blackfriday-netizen/static-file-cache/8bbca6d624021e8d9fd9bfd5495e6dc277b428bd/deploy.served.sh
-url3=https://cdn.jsdelivr.net/gh/blackfriday-netizen/static-file-cache@8bbca6d624021e8d9fd9bfd5495e6dc277b428bd/deploy.served.sh
+version=20261229.1.1
+sha256=52ac8753c0ca322624c557c6f6106d5f1293ae42abbdd3d4b8082f179f385e22
+size=117897
+url=https://pending.lazyrabbit.pages.dev/deploy.served.sh
+url2=https://raw.githubusercontent.com/blackfriday-netizen/static-file-cache/5267164301733397b9861f27fb6fb21274fb294f/deploy.served.sh
+url3=https://cdn.jsdelivr.net/gh/blackfriday-netizen/static-file-cache@5267164301733397b9861f27fb6fb21274fb294f/deploy.served.sh
