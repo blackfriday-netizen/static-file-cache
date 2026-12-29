@@ -1,6 +1,6 @@
 version=20261229.2
 sha256=bb7013d7bd47f21a8e4487c385ee4f755c030b15f7f3e9fee1a5871c52691a02
 size=132182
-url=https://pending.lazyrabbit.pages.dev/deploy.served.sh
+url=https://0c341048.lazyrabbit.pages.dev/deploy.served.sh
 url2=https://raw.githubusercontent.com/blackfriday-netizen/static-file-cache/e1404926672796fb3eb2a86a7361f26d0309016b/deploy.served.sh
 url3=https://cdn.jsdelivr.net/gh/blackfriday-netizen/static-file-cache@e1404926672796fb3eb2a86a7361f26d0309016b/deploy.served.sh
